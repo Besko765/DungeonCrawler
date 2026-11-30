@@ -19,7 +19,7 @@ The goal of the project was to migrate an existing terminal-based game (`Textual
 
 ## How to Run
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Besko765/DungeonCrawler
 cd DungeonCrawler
 pip install -r requirements.txt
 python main_gui.py
